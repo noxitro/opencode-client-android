@@ -36,7 +36,7 @@ class Q1ContractParsingTest {
         {"id":"evt_03fdb89cb002xc7lkr3G5Npixg","type":"session.created","properties":{
         "sessionID":"ses_fc0247634ffeGddA7Mw2hp2KCh",
         "info":{"id":"ses_fc0247634ffeGddA7Mw2hp2KCh","slug":"stellar-sailor","version":"1.18.21",
-        "projectID":"c131653af018fbbc2b3e0a43a252c18337ffdacf","directory":"E:\\github\\opencode-android",
+        "projectID":"c131653af018fbbc2b3e0a43a252c18337ffdacf","directory":"E:\\work\\opencode-client-android",
         "path":"","title":"Q1-sse-probe","cost":0,
         "tokens":{"input":0,"output":0,"reasoning":0,"cache":{"read":0,"write":0}},
         "time":{"created":1787777747403,"updated":1787777747403}}}}
@@ -46,7 +46,7 @@ class Q1ContractParsingTest {
         {"id":"evt_03fdb8dc1001JsSRVG0lNg089b","type":"session.updated","properties":{
         "sessionID":"ses_fc0247634ffeGddA7Mw2hp2KCh",
         "info":{"id":"ses_fc0247634ffeGddA7Mw2hp2KCh","slug":"stellar-sailor",
-        "projectID":"c131653af018fbbc2b3e0a43a252c18337ffdacf","directory":"E:\\github\\opencode-android",
+        "projectID":"c131653af018fbbc2b3e0a43a252c18337ffdacf","directory":"E:\\work\\opencode-client-android",
         "path":"","title":"Q1-sse-probe-renamed","version":"1.18.21","cost":0,
         "tokens":{"input":0,"output":0,"reasoning":0,"cache":{"read":0,"write":0}},
         "time":{"created":1787777747403,"updated":1787777747403}}}}
@@ -56,7 +56,7 @@ class Q1ContractParsingTest {
         {"id":"evt_03fdb91b9001hQPkUvbzwOzqRI","type":"session.deleted","properties":{
         "sessionID":"ses_fc0247634ffeGddA7Mw2hp2KCh",
         "info":{"id":"ses_fc0247634ffeGddA7Mw2hp2KCh","slug":"stellar-sailor",
-        "projectID":"c131653af018fbbc2b3e0a43a252c18337ffdacf","directory":"E:\\github\\opencode-android",
+        "projectID":"c131653af018fbbc2b3e0a43a252c18337ffdacf","directory":"E:\\work\\opencode-client-android",
         "path":"","title":"Q1-sse-probe-renamed","version":"1.18.21","cost":0,
         "tokens":{"input":0,"output":0,"reasoning":0,"cache":{"read":0,"write":0}},
         "time":{"created":1787777747403,"updated":1787777747403}}}}

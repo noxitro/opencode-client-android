@@ -1,4 +1,4 @@
-# opencode-android エージェント規約
+# opencode-client-android エージェント規約
 
 ## プロジェクトの目的
 

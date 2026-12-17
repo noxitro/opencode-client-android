@@ -164,7 +164,7 @@ class SessionListGroupingTest {
 
     @Test
     fun `directoryは末尾のフォルダ名だけを出す(Windowsパスも)`() {
-        assertEquals("opencode-android", shortDirectoryLabel("E:\\github\\opencode-android"))
+        assertEquals("opencode-client-android", shortDirectoryLabel("E:\\work\\opencode-client-android"))
         assertEquals("stub", shortDirectoryLabel("/tmp/stub"))
         assertEquals("stub", shortDirectoryLabel("/tmp/stub/"))
         assertEquals("home", shortDirectoryLabel("home"))

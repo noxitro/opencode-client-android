@@ -178,7 +178,7 @@ class Q8ContractParsingTest {
     fun `Symbol の非空応答は spec の required 通りにデコードできる`() {
         val json = """
             [{"name":"DiffController","kind":5,
-              "location":{"uri":"file:///E:/github/opencode-android/app/src/main/java/x.kt",
+              "location":{"uri":"file:///E:/work/opencode-client-android/app/src/main/java/x.kt",
                           "range":{"start":{"line":433,"character":6},"end":{"line":433,"character":20}}}}]
         """.trimIndent()
         val s = Q8Decode.symbols(json)[0]

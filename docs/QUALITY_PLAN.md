@@ -57,11 +57,11 @@ L3で欠陥E/F/G回収済み。
   - プロファイル / 請求 / 使用状況 / 機能(「4個有効」のように現在値を表示) / コネクト / 権限
   - **カラーモード(現在値「システム」)** / フォントスタイル(「デフォルト」) / 音声 / **触覚フィードバック(トグル)**
 
-### 2.4 opencode-androidへの写像
+### 2.4 opencode-client-androidへの写像
 
 Claudeアプリの概念をそのまま真似せず、opencodeの実力に写像する:
 
-| Claudeアプリ | opencode-android |
+| Claudeアプリ | opencode-client-android |
 |---|---|
 | 「接続済み/切断済み」(リモート接続状態) | `GET /session/status` + `session.status` SSE の `idle / busy / retry` |
 | 「リモートコントロール」ラベル | セッションの `directory` 短縮表示(プロジェクト識別) |

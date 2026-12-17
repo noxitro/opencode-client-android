@@ -154,7 +154,7 @@ effect_HttpApiError_* 系(400/401/403/404/409/429/500)。409=SessionBusyError(pr
 {"id":"evt_03fdb8dc1001JsSRVG0lNg089b","type":"session.updated","properties":{
   "sessionID":"ses_fc0247634ffeGddA7Mw2hp2KCh",
   "info":{"id":"ses_fc0247634ffeGddA7Mw2hp2KCh","slug":"stellar-sailor",
-          "projectID":"c1316…","directory":"E:\github\opencode-android","path":"",
+          "projectID":"c1316…","directory":"E:\work\opencode-client-android","path":"",
           "title":"Q1-sse-probe-renamed","version":"1.18.21","cost":0,
           "tokens":{"input":0,"output":0,"reasoning":0,"cache":{"read":0,"write":0}},
           "time":{"created":1787777747403,"updated":1787777747403}}}}
@@ -651,10 +651,10 @@ spec の `Provider` は任意フィールド `key: string` を持つ(上の requ
 
 **実測済み(2026-08-30、E2Eゲート)。** 接続済みプロバイダ8社(`auth.json` に実APIキーが
 設定された環境)に対し実物 serve 1.18.21 の `GET /provider`(**アプリが実際に叩く方**)を
-叩いたところ、**8/8 全社の `key` フィールドに実APIキーがバイト単位でそのまま平文で載っていた**
+叩いたところ、**8/8 すべての `key` フィールドに実APIキーがバイト単位でそのまま平文で載っていた**
 (値は報告に転記していない。長さのみ確認: 32〜73文字)。`GET /config/providers` でも同じ
 8/8 が確認できた。**「事前調査での申告」段階だった記述は、この実測で確定に格上げされた。**
-`options` は全社に存在するが、この測定環境では `HTTP-Referer` 等のブランディング系ヘッダのみで
+`options` はどのプロバイダにも存在するが、この測定環境では `HTTP-Referer` 等のブランディング系ヘッダのみで
 秘密は入っていなかった(器としては引き続き `{"apiKey": …}` を運びうる自由形オブジェクト)。
 
 **同じ器が1段下にもある。** spec の `Model`(= `Provider.models.<id>`)は required に
@@ -962,8 +962,8 @@ POST /api/session/{id}/model {"model":{"id":"no-such-model","providerID":"mistra
 
 ```
 # 同一 serve(1.18.21, port 4097)、同一 projectID(c131653a…)、違うのは directory だけ
-sid_A  directory = E:\dev\github.com\noxitro\opencode-android  (実在)
-sid_B  directory = E:\github\opencode-android                  (**移設前の旧パス。もう無い**)
+sid_A  directory = E:\work\github.com\opencode-client-android  (実在)
+sid_B  directory = E:\work\opencode-client-android             (**移設前の旧パス。もう無い**)
 
 POST /api/session/{sid_A}/model {"model":{"id":"mistral-small-latest","providerID":"mistral"}} -> 204
 POST /api/session/{sid_A}/agent {"agent":"build"}                                              -> 204
@@ -985,7 +985,7 @@ POST /api/session/{sid_B}/agent {"agent":"build"}                               
   204/400/401/404 のみ)。**未宣言の応答**である
 
 **このホストで踏みやすい理由**: `GET /session` の直近100件のうち **98件が旧パス
-`E:\github\opencode-android`** のセッションである(HANDOFF §0-4 のリポジトリ移設の残骸)。
+`E:\work\opencode-client-android`** のセッションである(HANDOFF §0-4 のリポジトリ移設の残骸)。
 一覧から適当に1件選ぶと 98% で 500 側を引く。ゲートが「常に 500」と読んだのはこのため。
 **新規に `POST /session` で作ったセッションは serve の cwd に紐づくので 204 側**になる。
 
@@ -1426,8 +1426,8 @@ GET /vcs/status?directory=<q7repo>   -> [{"file":"added2.txt","additions":2,"del
 
 ```
 GET /file?path=app
-[{"name":"build","path":"app\\build\\","absolute":"E:\\github\\opencode-android\\app\\build","type":"directory","ignored":true},
- {"name":"src","path":"app\\src\\","absolute":"E:\\github\\opencode-android\\app\\src","type":"directory","ignored":false},
+[{"name":"build","path":"app\\build\\","absolute":"E:\\work\\opencode-client-android\\app\\build","type":"directory","ignored":true},
+ {"name":"src","path":"app\\src\\","absolute":"E:\\work\\opencode-client-android\\app\\src","type":"directory","ignored":false},
  {"name":"build.gradle.kts","path":"app\\build.gradle.kts","absolute":"E:\\...\\app\\build.gradle.kts","type":"file","ignored":false}]
 ```
 
@@ -1599,7 +1599,7 @@ QUALITY_PLAN §5b Q9 が「実機検証タスク(実装の前に必ず)」とし
 ```
 POST /pty  {"command":"cmd.exe","args":[],"title":"probe"}
   -> 200 {"id":"pty_04f246e3f001Pdm7dahQta7B5e","title":"probe","command":"cmd.exe","args":[],
-          "cwd":"E:\\dev\\github.com\\noxitro\\opencode-android","status":"running","pid":58556}
+          "cwd":"E:\\work\\github.com\\opencode-client-android","status":"running","pid":58556}
 
 POST /pty/{id}/connect-token                        -> 403 {"_tag":"PtyForbiddenError",
                                                             "message":"Invalid PTY connect token request"}
@@ -1704,10 +1704,10 @@ TEXT 113 bytes  "\u001b[?9001h\u001b[?1004h\u001b[?25l\u001b[2J\u001b[m\u001b[H
                  Microsoft Windows [Version 10.0.26200.9168]
                  \u001b]0;C:\\Windows\\system32\\cmd.exe\u0007\u001b[?25h"
 TEXT 110 bytes  "\u001b[?25l\r\n(c) Microsoft Corporation. All rights reserved.
-                 \u001b[4;1HE:\\dev\\...\\opencode-android>\u001b[?25h"
+                 \u001b[4;1HE:\\work\\...\\opencode-client-android>\u001b[?25h"
 TEXT  12 bytes  "echo hello\r\n"                        <- 送った入力のエコー
-TEXT  66 bytes  "\u001b[?25lhello\u001b[7;1HE:\\dev\\...>\u001b[?25h"
-TEXT  45 bytes  "\r\nE:\\dev\\...\\opencode-android>"   <- U+0003(Ctrl+C)を送った直後
+TEXT  66 bytes  "\u001b[?25lhello\u001b[7;1HE:\\work\\...>\u001b[?25h"
+TEXT  45 bytes  "\r\nE:\\work\\...\\opencode-client-android>"   <- U+0003(Ctrl+C)を送った直後
 ```
 
 **メタが先頭に来るとは限らない。** リプレイ本文がある接続ではテキストが先に来て最後にメタ、

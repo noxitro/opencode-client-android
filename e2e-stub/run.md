@@ -350,8 +350,8 @@ curl.exe -s -H "Authorization: Basic $tok" http://localhost:4098/__stub/stats
 **実物 serve は絶対パスを受け付ける**(実測):
 
 ```
-GET /file/content?path=E%3A%2Fgithub%2Fopencode-android%2FAGENTS.md  -> 200 / 2,076 bytes
-GET /file/content?path=E%3A%5Cgithub%5Copencode-android%5CAGENTS.md  -> 200 / 2,076 bytes
+GET /file/content?path=E%3A%2Fwork%2Fopencode-client-android%2FAGENTS.md  -> 200 / 2,076 bytes
+GET /file/content?path=E%3A%5Cwork%5Copencode-client-android%5CAGENTS.md  -> 200 / 2,076 bytes
 GET /file/content?path=AGENTS.md                                      -> 200 / 2,076 bytes  (同じ)
 ```
 

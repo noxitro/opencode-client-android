@@ -255,7 +255,7 @@ class Q4ControllerTest {
                 title = "t",
                 time = SessionTimeDto(1, 1),
                 model = ModelRefDto(id = "m1", providerID = "p"),
-                directory = "E:/github/opencode-android",
+                directory = "E:/work/opencode-client-android",
             ),
         )
         val c = chat(g)
@@ -268,7 +268,7 @@ class Q4ControllerTest {
 
         val msg = c.state.value.sendError!!
         assertTrue("実測の原因を言う: " + msg, msg.contains("作業ディレクトリ"))
-        assertTrue("そのパスを名指しする: " + msg, msg.contains("E:/github/opencode-android"))
+        assertTrue("そのパスを名指しする: " + msg, msg.contains("E:/work/opencode-client-android"))
         assertTrue("断定しない: " + msg, msg.contains("区別する手立て"))
         // モデルは変わっていない(帯を足しただけ)。
         assertEquals("m1", c.state.value.sessionModel?.id)
