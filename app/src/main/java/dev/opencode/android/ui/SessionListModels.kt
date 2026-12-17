@@ -144,7 +144,7 @@ fun relativeTimeLabel(updatedMs: Long?, nowMs: Long, zone: ZoneId): String {
 
 /**
  * §2.4 の写像「『リモートコントロール』ラベル → セッションの `directory` 短縮表示」。
- * 実サーバーの directory は `E:\github\opencode-android` のような Windows パスでも来るので
+ * 実サーバーの directory は `E:\work\opencode-client-android` のような Windows パスでも来るので
  * 両方の区切りを見る。
  */
 fun shortDirectoryLabel(directory: String?): String? {

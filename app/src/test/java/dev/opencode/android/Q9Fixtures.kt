@@ -27,13 +27,13 @@ object Q9Fixtures {
      */
     const val CREATE_PTY_JSON = """
 {"id":"pty_04f246e3f001Pdm7dahQta7B5e","title":"probe","command":"cmd.exe","args":[],
- "cwd":"E:\\dev\\github.com\\noxitro\\opencode-android","status":"running","pid":58556}
+ "cwd":"E:\\work\\github.com\\opencode-client-android","status":"running","pid":58556}
 """
 
     /** `GET /pty` の応答(走っている1件)。 */
     const val LIST_PTY_JSON = """
 [{"id":"pty_04f2528ca001vnCCP68BAoLQlf","title":"v1probe","command":"cmd.exe","args":[],
-  "cwd":"E:\\dev\\github.com\\noxitro\\opencode-android","status":"running","pid":58076}]
+  "cwd":"E:\\work\\github.com\\opencode-client-android","status":"running","pid":58076}]
 """
 
     /** `POST /pty/{id}/connect-token` の応答(`x-opencode-ticket: 1` あり)。 */
@@ -55,7 +55,7 @@ object Q9Fixtures {
     const val EVENT_CREATED = """
 {"id":"evt_04f2528d4001HNmsxXtFNCiLUm","type":"pty.created","properties":{"info":
  {"id":"pty_04f2528ca001vnCCP68BAoLQlf","title":"v1probe","command":"cmd.exe","args":[],
-  "cwd":"E:\\dev\\github.com\\noxitro\\opencode-android","status":"running","pid":58076}}}
+  "cwd":"E:\\work\\github.com\\opencode-client-android","status":"running","pid":58076}}}
 """
 
     /**
@@ -110,7 +110,7 @@ object Q9Fixtures {
     /** 2フレーム目(**110 バイト**)。`ESC[4;1H` のカーソル移動が含まれる。 */
     const val BANNER_FRAME_2 =
         "\u001b[?25l\r\n(c) Microsoft Corporation. All rights reserved." +
-            "\u001b[4;1HE:\\dev\\github.com\\noxitro\\opencode-android>" +
+            "\u001b[4;1HE:\\work\\github.com\\opencode-client-android>" +
             "\u001b[?25h"
 
     /** `echo hello\r` を送ったときのエコー(**12 バイト**)。 */
@@ -118,8 +118,8 @@ object Q9Fixtures {
 
     /** その出力(**66 バイト**)。`hello` の後にカーソル移動が来る。 */
     const val ECHO_OUTPUT_FRAME =
-        "\u001b[?25lhello\u001b[7;1HE:\\dev\\github.com\\noxitro\\opencode-android>\u001b[?25h"
+        "\u001b[?25lhello\u001b[7;1HE:\\work\\github.com\\opencode-client-android>\u001b[?25h"
 
     /** Ctrl+C(U+0003)を送った直後の出力(**45 バイト**)。改行して新しいプロンプトが出る。 */
-    const val CTRL_C_FRAME = "\r\nE:\\dev\\github.com\\noxitro\\opencode-android>"
+    const val CTRL_C_FRAME = "\r\nE:\\work\\github.com\\opencode-client-android>"
 }

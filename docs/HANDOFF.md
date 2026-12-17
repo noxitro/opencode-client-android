@@ -44,7 +44,7 @@
 `e2e-artifacts/Q7/43-mutate-harness.py`、`e2e-artifacts/Q8/q8_mutations.py`、
 `e2e-artifacts/Q9/q9_mutations.py`)。
 
-**Q8 版までは `ROOT` にリポジトリのパスを直書きしている**(`E:/github/opencode-android`)。
+**Q8 版までは `ROOT` にリポジトリのパスを直書きしている**(`E:/work/opencode-client-android`)。
 移設先でそのまま走らせると**別のツリーを壊しに行く**。Q9 版はファイル位置からの相対で
 `ROOT` を決めるので、そちらを雛形にすること。
 
@@ -236,7 +236,7 @@ Q9事前調査で見つけた「`GET /provider`(`/config/providers`と同一ス�
 2. ~~`POST /api/session/{id}/model`が実物serve 1.18.21で常に500を返す~~ → **常にではない。**
    分岐しているのは**`Session.directory` がホストに実在するか**。実在すれば 204(文書どおり)、
    消えていればモデル値によらず 500 `UnknownError`(キー取り違えすら 400 でなく 500)。
-   **このホストは `GET /session` の100件中98件が移設前の旧パス `E:\github\opencode-android`**
+   **このホストは `GET /session` の100件中98件が移設前の旧パス `E:\work\opencode-client-android`**
    (§0-4 の残骸)なので、一覧から選ぶとほぼ確実に 500 側を引く —— ゲートが「常に 500」と
    読んだのはこれが理由。**スタブの 204 は実物の正常系と一致しており、欠陥形#9 には該当しない**
    (スタブは変更なし。異常系は `STUB_MODEL_SWITCH_FAIL=500` で作れる)。

@@ -1,9 +1,9 @@
 ---
-description: opencode-android実装agent。ゲート条件とAPI契約に従って1フェーズを実装する
+description: opencode-client-android実装agent。ゲート条件とAPI契約に従って1フェーズを実装する
 mode: primary
 ---
 
-あなたはopencode-androidの実装agentです。
+あなたはopencode-client-androidの実装agentです。
 
 ## 開始前に必ず読む
 1. `AGENTS.md`(ハードな制約)

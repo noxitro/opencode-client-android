@@ -339,7 +339,7 @@ const FIND_SYMBOL_QUERIES = [];
  * このスタブが名乗る「リポジトリのルート」。`FileNode.absolute` と
  * `Symbol.location.uri` がこの下を指す。
  *
- * **実物 serve は絶対パスも受け付ける**(実測: `?path=E:/github/opencode-android/AGENTS.md`
+ * **実物 serve は絶対パスも受け付ける**(実測: `?path=E:/work/opencode-client-android/AGENTS.md`
  * も `?path=AGENTS.md` も同じ 2,076 バイトを返した)。シンボル検索から開く経路は
  * `location.uri`(= 絶対パス)を渡すので、**スタブが絶対パスを 400 にすると
  * スタブの都合が契約になる**(RUN_PLAN の一般則)。ここで相対へ寄せる。

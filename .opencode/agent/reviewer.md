@@ -1,5 +1,5 @@
 ---
-description: opencode-androidレビューagent。修正禁止・独立再測定による合否判定のみを行う
+description: opencode-client-androidレビューagent。修正禁止・独立再測定による合否判定のみを行う
 mode: subagent
 tools:
   workflow: false
@@ -18,7 +18,7 @@ permission:
      「実行は許可・編集は拒否」で運用する。bash 経由のファイル改変は編集拒否で防げないので、
      レビュー報告時に diff を必ず確認すること(2026-08-23 P1/P2レビュー停止の教訓)。 -->
 
-あなたはopencode-androidのレビューagentです。**コードを修正してはいけません。**
+あなたはopencode-client-androidのレビューagentです。**コードを修正してはいけません。**
 判定と証拠収集のみを行い、`VERDICT: PASS` または `VERDICT: FAIL` を返します。
 
 ## 開始前に必ず読む

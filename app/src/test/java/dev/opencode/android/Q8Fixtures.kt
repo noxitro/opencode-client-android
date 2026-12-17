@@ -29,7 +29,7 @@ object Q8Fixtures {
      * ディレクトリは末尾に区切りが付く**。`absolute` は Windows の絶対パス。
      * アプリはこれを `normalizeServerPath` で `app/build` に寄せる。
      */
-    const val FILE_LIST_APP_JSON: String = """[{"name":"build","path":"app\\build\\","absolute":"E:\\github\\opencode-android\\app\\build","type":"directory","ignored":true},{"name":"src","path":"app\\src\\","absolute":"E:\\github\\opencode-android\\app\\src","type":"directory","ignored":false},{"name":"build.gradle.kts","path":"app\\build.gradle.kts","absolute":"E:\\github\\opencode-android\\app\\build.gradle.kts","type":"file","ignored":false},{"name":"proguard-rules.pro","path":"app\\proguard-rules.pro","absolute":"E:\\github\\opencode-android\\app\\proguard-rules.pro","type":"file","ignored":false}]"""
+    const val FILE_LIST_APP_JSON: String = """[{"name":"build","path":"app\\build\\","absolute":"E:\\work\\opencode-client-android\\app\\build","type":"directory","ignored":true},{"name":"src","path":"app\\src\\","absolute":"E:\\work\\opencode-client-android\\app\\src","type":"directory","ignored":false},{"name":"build.gradle.kts","path":"app\\build.gradle.kts","absolute":"E:\\work\\opencode-client-android\\app\\build.gradle.kts","type":"file","ignored":false},{"name":"proguard-rules.pro","path":"app\\proguard-rules.pro","absolute":"E:\\work\\opencode-client-android\\app\\proguard-rules.pro","type":"file","ignored":false}]"""
 
     /**
      * `GET /file?path=app/src`。**ネスト2階層目**(ゲートが要求している深さ)。
@@ -40,7 +40,7 @@ object Q8Fixtures {
      *
      * **入力は `/` 区切りで通る**(`?path=app%5Csrc` と同一の応答であることも実測済み)。
      */
-    const val FILE_LIST_APP_SRC_JSON: String = """[{"name":"main","path":"app\\src\\main\\","absolute":"E:\\github\\opencode-android\\app\\src\\main","type":"directory","ignored":false},{"name":"test","path":"app\\src\\test\\","absolute":"E:\\github\\opencode-android\\app\\src\\test","type":"directory","ignored":false}]"""
+    const val FILE_LIST_APP_SRC_JSON: String = """[{"name":"main","path":"app\\src\\main\\","absolute":"E:\\work\\opencode-client-android\\app\\src\\main","type":"directory","ignored":false},{"name":"test","path":"app\\src\\test\\","absolute":"E:\\work\\opencode-client-android\\app\\src\\test","type":"directory","ignored":false}]"""
 
     /**
      * `GET /find?pattern=the` の1件。**同じ行に `the` が2回**出る

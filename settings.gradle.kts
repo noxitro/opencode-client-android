@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "opencode-android"
+rootProject.name = "opencode-client-android"
 include(":app")

@@ -1,0 +1,6 @@
+# git-hooks/scan.sh の対象から外すパス(1 行 1 パス、完全一致)。理由をコメントで残す。
+
+# 端末の出力の例。cmd.exe が起動時に出す著作権の行を、記録のとおりに含む。
+app/src/test/java/dev/opencode/android/Q9AnsiTest.kt
+app/src/test/java/dev/opencode/android/Q9Fixtures.kt
+docs/API_CONTRACT.md

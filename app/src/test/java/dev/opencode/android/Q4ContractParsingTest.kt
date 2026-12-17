@@ -99,7 +99,7 @@ class Q4ContractParsingTest {
     private val realCreatedSession = """
         {"id":"ses_fbebc2a78ffeMMjWyj0mBPzBKu","slug":"neon-river",
          "projectID":"c131653af018fbbc2b3e0a43a252c18337ffdacf",
-         "directory":"E:\\github\\opencode-android","path":"",
+         "directory":"E:\\work\\opencode-client-android","path":"",
          "cost":0,"tokens":{"input":0,"output":0,"reasoning":0,"cache":{"read":0,"write":0}},
          "title":"Q4-model-probe","agent":"plan",
          "model":{"id":"mistral-medium-latest","providerID":"mistral"},

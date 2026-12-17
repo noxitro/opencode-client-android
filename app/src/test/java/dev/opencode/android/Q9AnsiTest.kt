@@ -127,7 +127,7 @@ class Q9AnsiTest {
         assertEquals(
             listOf(
                 "Microsoft Windows [Version 10.0.26200.9168]",
-                "(c) Microsoft Corporation. All rights reserved.E:\\dev\\github.com\\noxitro\\opencode-android>",
+                "(c) Microsoft Corporation. All rights reserved.E:\\work\\github.com\\opencode-client-android>",
             ),
             buffer.lines.map { it.text },
         )
