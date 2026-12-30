@@ -1,0 +1,13 @@
+# git-hooks/scan.sh の対象から外すパス(1 行 1 パス、完全一致)。理由をコメントで残す。
+
+# 端末の出力の例。cmd.exe が起動時に出す著作権の行を、記録のとおりに含む。
+app/src/test/java/dev/opencode/android/Q9AnsiTest.kt
+app/src/test/java/dev/opencode/android/Q9Fixtures.kt
+docs/API_CONTRACT.md
+
+# Gradle が生成するスクリプト。Gradle 自身の Apache-2.0 の著作権表示を含む。
+gradlew
+gradlew.bat
+
+# 同梱・依存する第三者成果物の著作権表示とライセンスを載せる文書。
+THIRD_PARTY_NOTICES.md
